@@ -1,19 +1,19 @@
-# YOLO PPE Project
+# YOLO PPE Monitoring System
 
-Aplikasi pemantauan penggunaan APD dengan YOLO, OpenCV, dan Streamlit.
+An AI-powered PPE monitoring project using YOLO, OpenCV, and Streamlit. It monitors CCTV or IP camera streams and detects helmets, masks, and safety vests.
 
-## Isi
+## Contents
 
-- `src/monitor_apd_local.py`: pemantauan dari kamera RTSP.
-- `src/monitor_apd_streamlit.py`: dashboard Streamlit.
-- `models/Deteksi_APD.onnx`: model deteksi.
-- `requirements.txt`: paket Python yang diperlukan.
+- `src/monitor_apd_local.py`: local monitoring through an RTSP camera stream.
+- `src/monitor_apd_streamlit.py`: Streamlit monitoring dashboard.
+- `models/Deteksi_APD.onnx`: PPE detection model.
+- `requirements.txt`: required Python packages.
 
-## Menjalankan
+## Setup and Run
 
-1. Buat environment: `python3 -m venv .venv` lalu aktifkan dengan `source .venv/bin/activate`.
-2. Pasang paket: `pip install -r requirements.txt`.
-3. Untuk pemantauan lokal, salin `.env.example` menjadi `.env` dan isi pengaturan RTSP.
-4. Jalankan `python src/monitor_apd_local.py` atau buka dashboard dengan `streamlit run src/monitor_apd_streamlit.py`.
+1. Create and activate a virtual environment: `python3 -m venv .venv` followed by `source .venv/bin/activate`.
+2. Install the dependencies: `pip install -r requirements.txt`.
+3. For local RTSP monitoring, copy `.env.example` to `.env` and enter your camera settings.
+4. Run `python src/monitor_apd_local.py`, or start the dashboard with `streamlit run src/monitor_apd_streamlit.py`.
 
-Dashboard menyimpan pengaturan lokal ke `config_setting.json`; file itu diabaikan Git karena dapat berisi kredensial. Jangan unggah `.env`, konfigurasi lokal, atau foto CCTV yang belum ditinjau.
+The dashboard saves its local settings to `config_setting.json`. Git ignores this file because it may contain credentials. Do not commit `.env`, local settings, or CCTV footage unless they have been reviewed for sharing.
